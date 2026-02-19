@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sejal Marathe | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins', sans-serif;
+        }
+
+        body{
+            background:#0f0f1a;
+            color:white;
+            overflow-x:hidden;
+        }
+
+        header{
+            text-align:center;
+            padding:80px 20px;
+            background: linear-gradient(135deg,#1f1c2c,#8e788f);
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        header h1{
+            font-size:45px;
+            letter-spacing:2px;
+        }
+
+        header p{
+            margin-top:10px;
+            font-size:18px;
+            opacity:0.8;
+        }
+
+        section{
+            padding:60px 20px;
+            max-width:1000px;
+            margin:auto;
+        }
+
+        h2{
+            text-align:center;
+            margin-bottom:30px;
+            color:#9a6b9c;
+        }
+
+        .card-container{
+            display:grid;
+            grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+        }
+
+        .card{
+            background:#1e1e2f;
+            padding:25px;
+            border-radius:15px;
+            text-align:center;
+            transition:0.4s;
+            transform:translateY(30px);
+            opacity:0;
+        }
+
+        .card.show{
+            transform:translateY(0);
+            opacity:1;
+        }
+
+        .card:hover{
+            transform:scale(1.05);
+            box-shadow:0 0 20px #bb86fc;
+        }
+
+        .btn{
+            display:inline-block;
+            margin-top:15px;
+            padding:8px 20px;
+            background:#bb86fc;
+            color:black;
+            border-radius:20px;
+            text-decoration:none;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:white;
+            color:#bb86fc;
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            background:#1a1a2e;
+            margin-top:40px;
+        }
+
+        /* Animation */
+        @keyframes fadeIn{
+            from{opacity:0;}
+            to{opacity:1;}
+        }
+        h2{
+            text-align: center;
+        }
+        p{
+            text-align: center;
+        }
+
+        a{
+            text-align: center;
+        }
+        .btn{
+           display:block;
+           width:150px;
+           margin:15px auto;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Sejal Marathe</h1>
+    <p>BCA Student | Web Developer </p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">
+        Hello! I am a passionate BCA student who loves building websites and learning new technologies.
+        My goal is to become a professional Web Developer.
+    </p>
+</section>
+  
+<section>
+    <h2>My Projects</h2>
+
+    <a href="c:\Users\Lenovo\Desktop\My-First-Website\Ecommerce\index.html" 
+     class="btn" 
+     target="_blank">
+     View Live
+  </a>
+
+        <div class="card">
+            <h3>E-Commerce Website</h3>
+            <p>Shopping site using HTML, CSS, JS.</p>
+        </div>
+               <br>
+  <a href="c:\Users\Lenovo\Desktop\My-First-Website\Registration_Form.html" 
+     class="btn" 
+     target="_blank">
+     View Live
+  </a>
+           
+        <div class="card">
+            <h3>Registration Form</h3>
+            <p>jQuery validation form project.</p>
+        </div>
+               <br>
+
+    <a href="c:\Users\Lenovo\Desktop\My-First-Website\Ecommerce\Basic_Calculator.HTML" 
+     class="btn" 
+     target="_blank">
+     View Live
+   </a>
+        
+     <div class="card">
+            <h3>Basic Clculator-jQuery</h3>
+            <p>jQuery validation Calculator.</p>
+        </div>       
+
+           <br>
+
+  </a>         
+       <h2>Contact Me</h2>
+       <p>Email: sejalmarathe188@gmail.com</p>
+       <p>Instagram: @marathe.sejal.18</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+    © 2026 Sejal Marathe | All Rights Reserved
+</footer>
+
+<script>
+    // Scroll Animation
+    const cards = document.querySelectorAll('.card');
+
+    window.addEventListener('scroll', () => {
+        const triggerBottom = window.innerHeight * 0.85;
+
+        cards.forEach(card => {
+            const cardTop = card.getBoundingClientRect().top;
+
+            if(cardTop < triggerBottom){
+                card.classList.add('show');
+            }
+        });
+    });
+
+    
+
+    // Welcome animation popup
+    setTimeout(() => {
+        alert("Welcome to Sejal's Portfolio!");
+    }, 1000);
+</script>
+
+</body>
+</html>
